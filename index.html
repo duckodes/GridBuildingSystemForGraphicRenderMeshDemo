@@ -24,11 +24,11 @@
       <div id="unity-webgl-logo"></div>
       <div id="unity-fullscreen-button"></div>
     </div>
-    <div id="color-option">
-      <label for="color" id="grid-size-label">網格大小</label>
-      <input type="number" name="number" id="grid-size" value="20">
-      <label for="color" id="grid-radius-label">顯示漸變網格半徑</label>
-      <input type="number" name="number" id="grid-radius"  value="5">
+    <div id="option">
+      <label for="grid-size" id="grid-size-label">網格大小: <span>20</span></label>
+      <input type="range" name="grid-size" id="grid-size" value="20" min="0" max="1000" step="1">
+      <label for="grid-radius" id="grid-radius-label">網格半徑: <span>5</span></label>
+      <input type="range" name="grid-radius" id="grid-radius" value="5" min="0" max="1000" step="1">
       <label for="color" id="color-grid-picker-label">網格顏色</label>
       <input type="color" id="color-grid-picker" value="#ffffff">
       <label for="color" id="color-quad-line-picker-label">最大邊寬顏色</label>
@@ -74,11 +74,11 @@
     }
 
     var buildUrl = "Build";
-    var loaderUrl = buildUrl + "/GridBuildingSystem.loader.js";
+    var loaderUrl = buildUrl + "/GridBuildingSystemForGraphicRenderMeshDemo.loader.js";
     var config = {
-      dataUrl: buildUrl + "/GridBuildingSystem.data",
-      frameworkUrl: buildUrl + "/GridBuildingSystem.framework.js",
-      codeUrl: buildUrl + "/GridBuildingSystem.wasm",
+      dataUrl: buildUrl + "/GridBuildingSystemForGraphicRenderMeshDemo.data",
+      frameworkUrl: buildUrl + "/GridBuildingSystemForGraphicRenderMeshDemo.framework.js",
+      codeUrl: buildUrl + "/GridBuildingSystemForGraphicRenderMeshDemo.wasm",
       streamingAssetsUrl: "StreamingAssets",
       companyName: "DefaultCompany",
       productName: "BuildingSystem",
@@ -151,14 +151,16 @@
         });
         document.getElementById("grid-size").addEventListener("input", (e) => {
           var size = e.target.value;
+          document.getElementById("grid-size-label").querySelector('span').textContent = size;
           unityInstance.SendMessage("PlaneForGraphicRenderMesh", "SetGridSize", size);
         });
         document.getElementById("grid-radius").addEventListener("input", (e) => {
           var size = e.target.value;
+          document.getElementById("grid-radius-label").querySelector('span').textContent = size;
           unityInstance.SendMessage("PlaneForGraphicRenderMesh", "SetGridRadius", size);
         });
         setTimeout(() => {
-          document.getElementById("color-option").style.display = "block";
+          document.getElementById("option").style.display = "block";
         }, 2200);
       }).catch((message) => {
         alert(message);

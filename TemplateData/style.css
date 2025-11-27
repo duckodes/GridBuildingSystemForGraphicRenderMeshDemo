@@ -88,103 +88,117 @@ body {
     display: none
 }
 
-#color-option {
+#option {
     display: none;
 }
 
 #color-grid-picker-label {
     position: fixed;
-    bottom: 25px;
-    left: 50px;
+    top: 25px;
+    right: 50px;
     color: #fff;
 }
 
 #color-grid-picker {
     position: fixed;
-    bottom: 25px;
-    left: 250px;
+    top: 25px;
+    right: 150px;
 }
 
 #color-quad-line-picker-label {
     position: fixed;
-    bottom: 50px;
-    left: 50px;
+    top: 50px;
+    right: 50px;
     color: #fff;
     z-index: 0;
 }
 
 #color-quad-line-picker {
     position: fixed;
-    bottom: 50px;
-    left: 250px;
+    top: 50px;
+    right: 150px;
 }
 
 #color-quad-fade-picker-label {
     position: fixed;
-    bottom: 75px;
-    left: 50px;
+    top: 75px;
+    right: 150px;
     color: #fff;
     z-index: 0;
 }
 
 #color-quad-fade-picker {
     position: fixed;
-    bottom: 75px;
-    left: 250px;
+    top: 75px;
+    right: 325px;
 }
 
 #color-can-place-picker-label {
     position: fixed;
-    bottom: 100px;
-    left: 50px;
+    top: 100px;
+    right: 150px;
     color: #fff;
     z-index: 0;
 }
 
 #color-can-place-picker {
     position: fixed;
-    bottom: 100px;
-    left: 250px;
+    top: 100px;
+    right: 325px;
 }
 
 #color-cannot-place-picker-label {
     position: fixed;
-    bottom: 125px;
-    left: 50px;
+    top: 125px;
+    right: 150px;
     color: #fff;
     z-index: 0;
 }
 
 #color-cannot-place-picker {
     position: fixed;
-    bottom: 125px;
-    left: 250px;
+    top: 125px;
+    right: 325px;
 }
 
 #grid-size-label {
     position: fixed;
-    bottom: 200px;
-    left: 50px;
+    top: 75px;
+    right: 50px;
     color: #fff;
     z-index: 0;
+    writing-mode: vertical-lr;
+}
+
+#grid-size-label>span {
+    writing-mode: horizontal-tb;
 }
 
 #grid-size {
     position: fixed;
-    bottom: 200px;
-    left: 250px;
+    top: 75px;
+    right: 70px;
+    height: 50%;
+    writing-mode: vertical-lr;
 }
 
 #grid-radius-label {
     position: fixed;
-    bottom: 225px;
-    left: 50px;
+    top: 75px;
+    right: 100px;
     color: #fff;
     z-index: 0;
+    writing-mode: vertical-lr;
+}
+
+#grid-radius-label>span {
+    writing-mode: horizontal-tb;
 }
 
 #grid-radius {
     position: fixed;
-    bottom: 225px;
-    left: 250px;
+    top: 75px;
+    right: 125px;
+    height: 50%;
+    writing-mode: vertical-lr;
 }
